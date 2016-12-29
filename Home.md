@@ -1,1 +1,8 @@
 Welcome to the picklist wiki!
+
+Feel free to just grab the minimum set of files. They are located at the following locations:
+
+* Scripts/Libraries/jquery-1.10.2.min.js
+* Scripts/Libraries/jquery-ui.min.js
+* Scripts/Widgets/picklist.widget.js
+* Content/picklist.css
