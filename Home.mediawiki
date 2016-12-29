@@ -1,10 +1,10 @@
 <pre>
-&lt;div class="container"&gt;
-    &lt;div id="picklist" class="picklist">&lt;/div&gt;
-&lt;/div&gt;
+<div class="container">
+    <div id="picklist" class="picklist"></div>
+</div>
 
-&lt;script src="/scripts/widgets/picklist.widget.js"&gt;&lt;/script&gt;
-&lt;script&gt;
+<script src="~/Scripts/Widgets/picklist.widget.js"></script>
+<script>
     $(document).ready(function () {
         var data = [
             { Value: "1", Text: "Mexican" },
@@ -18,10 +18,14 @@
         ];
 
         $("#picklist").PickList({
+            //Ajax: {
+            //    url: "/home/GetList",
+            //    data: ""
+            //},
             Data: data,
             ActiveLabel: "Active",
             InactiveLabel: "Inactive"
         });
     });
-&lt;/script&gt;
+</script>
 </pre>
