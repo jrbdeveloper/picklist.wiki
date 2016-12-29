@@ -18,10 +18,6 @@
         ];
 
         $("#picklist").PickList({
-            //Ajax: {
-            //    url: "/home/GetList",
-            //    data: ""
-            //},
             Data: data,
             ActiveLabel: "Active",
             InactiveLabel: "Inactive"
